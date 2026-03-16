@@ -1,0 +1,24 @@
+# Environment
+.env
+*.env
+
+# Dataset (too large for git)
+data/
+
+# Node
+node_modules/
+dist/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.Python
+
+# Hermes sessions
+sessions/
+logs/
+
+# OS
+.DS_Store
+*.swp
